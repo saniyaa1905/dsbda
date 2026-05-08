@@ -1,0 +1,10 @@
+Year,Month,Temperature,DewPoint,WindSpeed
+2023,Jan,30,18,12
+2023,Jan,32,20,10
+2023,Feb,28,17,14
+2023,Feb,29,18,13
+2024,Jan,31,21,15
+2024,Jan,30,20,14
+2024,Feb,27,16,11
+2024,Feb,28,17,12
+

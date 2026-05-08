@@ -1,0 +1,50 @@
+SCALA SPARK WORD COUNT PRACTICAL
+
+STEP 1: Open Command Prompt
+
+STEP 2: Go to Spark bin folder
+
+cd C:\spark\spark-4.1.1-bin-hadoop3\bin
+
+STEP 3: Start Spark Shell
+
+spark-shell
+
+STEP 4: Create input file
+
+Create file:
+C:\spark-proj\input.txt
+
+Add this content:
+
+apple mango apple
+banana mango apple
+banana orange mango
+
+STEP 5: Run Scala Spark Code
+
+// Read input text file
+val data = sc.textFile("C:/spark-proj/input.txt")
+
+// Split lines into words
+val words = data.flatMap(line => line.split(" "))
+
+// Create word and count pairs
+val pairs = words.map(word => (word, 1))
+
+// Count frequency of each word
+val counts = pairs.reduceByKey(_ + _)
+
+// Display final output
+counts.collect().foreach(println)
+
+EXPECTED OUTPUT
+
+(apple,3)
+(mango,3)
+(banana,2)
+(orange,1)
+
+VIVA ANSWER
+
+Word Count in Spark is used to count how many times each word appears in a text file using distributed processing.
